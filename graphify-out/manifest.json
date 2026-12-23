@@ -1,8 +1,8 @@
 {
   ".github/workflows/quality.yml": {
-    "mtime": 1798029077.0570526,
-    "seen": 1798030715.4124339,
-    "ast_hash": "775c3df36a703deb49a4b4d77d94d8d0",
+    "mtime": 1798044163.39638,
+    "seen": 1798044200.8498602,
+    "ast_hash": "fccf1da99307234a015c600c4b1248af",
     "semantic_hash": ""
   },
   ".husky/pre-commit": {
@@ -30,9 +30,9 @@
     "semantic_hash": ""
   },
   "package.json": {
-    "mtime": 1798043599.4881103,
-    "seen": 1798043682.073185,
-    "ast_hash": "0cd30d89206cf2e513caf91addc4b6ac",
+    "mtime": 1798044084.3610816,
+    "seen": 1798044200.849868,
+    "ast_hash": "0d922dfd1649446b5ec1ce7be2b7b274",
     "semantic_hash": ""
   },
   "playwright.config.ts": {
@@ -42,9 +42,9 @@
     "semantic_hash": ""
   },
   "pnpm-workspace.yaml": {
-    "mtime": 1798028459.7699337,
-    "seen": 1798030715.4124422,
-    "ast_hash": "27e2f005fa3d1aca9d2a6d6fad33bbb6",
+    "mtime": 1798044043.2016847,
+    "seen": 1798044200.849869,
+    "ast_hash": "1174e17bd1b786e4d202afe0a980d812",
     "semantic_hash": ""
   },
   "scripts/check-governance.mjs": {
@@ -564,9 +564,9 @@
     "semantic_hash": ""
   },
   "docs/distribution/RELEASE_PROCESS.md": {
-    "mtime": 1798043433.742298,
-    "seen": 1798043682.07324,
-    "ast_hash": "e651a7ea9d926dc345d90c551b0a0920",
+    "mtime": 1798044163.3989007,
+    "seen": 1798044200.849953,
+    "ast_hash": "9b06c000cfa9dc71afbc04523aace01b",
     "semantic_hash": ""
   },
   "docs/engineering/CODE_QUALITY_POLICY.md": {
@@ -576,9 +576,9 @@
     "semantic_hash": ""
   },
   "docs/engineering/DEPENDENCY_REGISTRY.md": {
-    "mtime": 1798028830.8163073,
-    "seen": 1798030715.412488,
-    "ast_hash": "e095cce55fa1bb780629b0b023c2232f",
+    "mtime": 1798044163.3939118,
+    "seen": 1798044200.849955,
+    "ast_hash": "96121efe3119b6074a56b505a189057e",
     "semantic_hash": ""
   },
   "docs/engineering/QUALITY_GATES.md": {
@@ -906,9 +906,9 @@
     "semantic_hash": ""
   },
   ".github/workflows/release.yml": {
-    "mtime": 1798043599.496641,
-    "seen": 1798043682.07318,
-    "ast_hash": "7e3790db77c9ea16efa7e8d6b3dd1827",
+    "mtime": 1798044163.397678,
+    "seen": 1798044200.8498619,
+    "ast_hash": "4feff71600f8432fdfef2d567421a0b0",
     "semantic_hash": ""
   },
   ".github/PULL_REQUEST_TEMPLATE.md": {
@@ -936,9 +936,9 @@
     "semantic_hash": ""
   },
   "pnpm-lock.yaml": {
-    "mtime": 1798028831.0101147,
-    "seen": 1798030715.412506,
-    "ast_hash": "78271e0d84eb0a0a223497c10e8a51c6",
+    "mtime": 1798044103.5774193,
+    "seen": 1798044200.8499851,
+    "ast_hash": "467d02787ec6a5b83e73a3a9f6873f2d",
     "semantic_hash": ""
   }
 }

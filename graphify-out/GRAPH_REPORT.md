@@ -1,7 +1,7 @@
 # Graph Report - nex-ui  (2026-12-23)
 
 ## Corpus Check
-- 141 files · ~29,090 words
+- 141 files · ~29,154 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 2 file(s) not represented in the graph (top: (none) 2)
 
@@ -11,7 +11,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `ec94af74`
+- Built from commit: `a3dfbbb1`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -74,22 +74,22 @@
 4. `vitest` - 18 edges
 5. `ThemeProvider()` - 13 edges
 6. `parseThemeConfiguration()` - 13 edges
-7. `IconName` - 11 edges
-8. `useTheme()` - 11 edges
+7. `@testing-library/react` - 11 edges
+8. `IconName` - 11 edges
 9. `Icon()` - 11 edges
-10. `@testing-library/react` - 11 edges
+10. `useTheme()` - 11 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `Design tokens` --references--> `ThemeConfiguration`  [INFERRED]
-  docs/design/DESIGN_TOKENS.md → src/themes/theme-config.ts
 - `Public API` --references--> `IconName`  [INFERRED]
   docs/architecture/PUBLIC_API.md → src/adapters/icon-adapter.tsx
-- `Theme customization` --references--> `ThemeConfiguration`  [INFERRED]
-  docs/design/THEME_CUSTOMIZATION.md → src/themes/theme-config.ts
+- `Design tokens` --references--> `ThemeConfiguration`  [INFERRED]
+  docs/design/DESIGN_TOKENS.md → src/themes/theme-config.ts
 - `Dependency rules` --references--> `IconName`  [INFERRED]
   docs/architecture/DEPENDENCY_RULES.md → src/adapters/icon-adapter.tsx
-- `Theme architecture` --references--> `ThemePreferenceStorage`  [INFERRED]
-  docs/design/THEME_ARCHITECTURE.md → src/themes/theme-preference.ts
+- `Theme customization` --references--> `ThemeConfiguration`  [INFERRED]
+  docs/design/THEME_CUSTOMIZATION.md → src/themes/theme-config.ts
+- `Theme architecture` --references--> `applyInitialTheme()`  [INFERRED]
+  docs/design/THEME_ARCHITECTURE.md → src/providers/theme-provider.tsx
 
 ## Import Cycles
 - None detected.
@@ -122,7 +122,7 @@ Nodes (16): jobs, quality, name, on, pull_request, push, permissions, contents (
 
 ### Community 6 - "devDependencies"
 Cohesion: 0.11
-Nodes (18): devDependencies, husky@9.1.7, postcss@8.5.6, react@18.3.1, @testing-library/jest-dom@8.0.0, @testing-library/react@16.3.3, @types/node@24.19.5, @types/react@18.3.18 (+10 more)
+Nodes (18): devDependencies, husky@9.1.7, postcss@8.5.35, react@18.3.1, @testing-library/jest-dom@8.0.0, @testing-library/react@16.3.3, @types/node@24.19.5, @types/react@18.3.18 (+10 more)
 
 ### Community 7 - "eslint.config.mjs"
 Cohesion: 0.15
@@ -142,7 +142,7 @@ Nodes (25): Contributing, Implemented and planned, Package architecture, Public 
 
 ### Community 11 - "check-source-comments.mjs"
 Cohesion: 0.06
-Nodes (41): vite@6.4.6, @vitejs/plugin-react@4.3.4, vite, @vitejs/plugin-react, collectComments(), collectHtmlComments(), collectShellComments(), getShellQuoteState() (+33 more)
+Nodes (41): vite@7.3.8, @vitejs/plugin-react@5.2.0, vite, @vitejs/plugin-react, collectComments(), collectHtmlComments(), collectShellComments(), getShellQuoteState() (+33 more)
 
 ### Community 12 - "with"
 Cohesion: 0.08

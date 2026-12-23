@@ -21,6 +21,7 @@ jobs:
           node-version: 24.18.0
           cache: pnpm
       - run: pnpm install --frozen-lockfile
+      - run: pnpm audit --registry=https://registry.npmjs.org
       - run: pnpm exec playwright install chromium
       - run: pnpm quality
       - name: Verify release tag matches package version

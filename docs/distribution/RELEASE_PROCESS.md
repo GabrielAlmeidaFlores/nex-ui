@@ -10,7 +10,8 @@ For each release:
 
 1. Update `package.json` and `CHANGELOG.md` intentionally and keep the React
    peer range compatible.
-2. Install from the frozen lockfile and run `pnpm quality`.
+2. Install from the frozen lockfile, run `pnpm audit`, and run `pnpm quality`.
+   Resolve all known advisories before publishing.
 3. Review the packed file list, declarations, CSS, bundle size, and isolated
    consumer output.
 4. Push the release commit and create a GitHub Release whose tag matches the
