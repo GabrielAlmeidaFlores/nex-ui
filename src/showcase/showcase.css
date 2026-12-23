@@ -35,6 +35,10 @@
   margin-top: var(--nex-space-2);
 }
 
+.showcaseThemeSwitcher select {
+  width: 5.125rem;
+}
+
 .showcaseGrid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));

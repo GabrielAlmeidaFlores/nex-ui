@@ -44,7 +44,11 @@ function ShowcaseContents() {
             Accessible, themeable primitives with explicit public contracts.
           </p>
         </div>
-        <ThemeSwitcher label="Theme mode" labels={themeLabels} />
+        <ThemeSwitcher
+          className="showcaseThemeSwitcher"
+          label="Theme mode"
+          labels={themeLabels}
+        />
       </header>
       <div className="showcaseGrid">
         {componentStories.map((story) => (
