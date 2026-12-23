@@ -492,9 +492,9 @@
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1798043433.7413929,
-    "seen": 1798043682.0732312,
-    "ast_hash": "9591879e7e766a00da7b1e1735a606a2",
+    "mtime": 1798043913.5648305,
+    "seen": 1798043921.686102,
+    "ast_hash": "bef8b275e6a3c26b12904ba04445e3dd",
     "semantic_hash": ""
   },
   "docs/AGENTS.md": {
@@ -927,6 +927,12 @@
     "mtime": 1798043443.579664,
     "seen": 1798043682.073232,
     "ast_hash": "07659a41241cabbb5b410af204485dc8",
+    "semantic_hash": ""
+  },
+  ".github/workflows/codeql.yml": {
+    "mtime": 1798043893.6995587,
+    "seen": 1798043921.686045,
+    "ast_hash": "fb767909a19d0265b8633a908edf8745",
     "semantic_hash": ""
   },
   "pnpm-lock.yaml": {

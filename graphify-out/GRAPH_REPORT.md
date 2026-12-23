@@ -1,14 +1,19 @@
 # Graph Report - nex-ui  (2026-12-23)
 
 ## Corpus Check
-- 140 files · ~29,029 words
+- 141 files · ~29,090 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 2 file(s) not represented in the graph (top: (none) 2)
 
 ## Summary
-- 640 nodes · 1005 edges · 65 communities (30 shown, 35 thin omitted)
+- 661 nodes · 1026 edges · 68 communities (31 shown, 37 thin omitted)
 - Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 14 edges (avg confidence: 0.92)
 - Token cost: 0 input · 0 output
+
+## Graph Freshness
+- Built from commit: `ec94af74`
+- Run `git rev-parse HEAD` and compare to check if the graph is stale.
+- Run `graphify update .` after code changes (no API cost).
 
 ## Community Hubs (Navigation)
 - index.ts
@@ -42,17 +47,20 @@
 - Changelog
 - Code quality policy
 - docs/AGENTS.md
-- husky@9.1.7
+- button.component.tsx
 - prettier@3.10.3
 - stylelint-config-standard@41.1.0
 - PACKAGE_BUILD.md
-- @types/node@24.19.5
-- @testing-library/jest-dom
+- analyze
+- dependency-cruiser@18.9.1
 - DEPENDENCY_REGISTRY.md
-- typescript
+- jsdom@31.3.0
 - Repository hygiene and Git ignore policy
 - SECURITY.md
-- @vitejs/plugin-react
+- parse5
+- stylelint@18.2.0
+- @testing-library/user-event
+- @vitest/coverage-v8@5.1.2
 - scripts/AGENTS.md
 - skills/AGENTS.md
 - src/AGENTS.md
@@ -66,35 +74,35 @@
 4. `vitest` - 18 edges
 5. `ThemeProvider()` - 13 edges
 6. `parseThemeConfiguration()` - 13 edges
-7. `@testing-library/react` - 11 edges
-8. `IconName` - 11 edges
+7. `IconName` - 11 edges
+8. `useTheme()` - 11 edges
 9. `Icon()` - 11 edges
-10. `useTheme()` - 11 edges
+10. `@testing-library/react` - 11 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `Public API` --references--> `IconName`  [INFERRED]
-  docs/architecture/PUBLIC_API.md → src/adapters/icon-adapter.tsx
 - `Design tokens` --references--> `ThemeConfiguration`  [INFERRED]
   docs/design/DESIGN_TOKENS.md → src/themes/theme-config.ts
-- `Dependency rules` --references--> `IconName`  [INFERRED]
-  docs/architecture/DEPENDENCY_RULES.md → src/adapters/icon-adapter.tsx
+- `Public API` --references--> `IconName`  [INFERRED]
+  docs/architecture/PUBLIC_API.md → src/adapters/icon-adapter.tsx
 - `Theme customization` --references--> `ThemeConfiguration`  [INFERRED]
   docs/design/THEME_CUSTOMIZATION.md → src/themes/theme-config.ts
-- `Theme architecture` --references--> `applyInitialTheme()`  [INFERRED]
-  docs/design/THEME_ARCHITECTURE.md → src/providers/theme-provider.tsx
+- `Dependency rules` --references--> `IconName`  [INFERRED]
+  docs/architecture/DEPENDENCY_RULES.md → src/adapters/icon-adapter.tsx
+- `Theme architecture` --references--> `ThemePreferenceStorage`  [INFERRED]
+  docs/design/THEME_ARCHITECTURE.md → src/themes/theme-preference.ts
 
 ## Import Cycles
 - None detected.
 
-## Communities (65 total, 35 thin omitted)
+## Communities (68 total, 37 thin omitted)
 
 ### Community 0 - "index.ts"
-Cohesion: 0.06
-Nodes (49): Theme architecture, Theme customization, themeIcons, ThemeSwitcher(), ThemeSwitcherLabels, ThemeSwitcherProps, labels, ThemeSummary() (+41 more)
+Cohesion: 0.07
+Nodes (48): Theme architecture, Theme customization, themeIcons, ThemeSwitcher(), ThemeSwitcherLabels, ThemeSwitcherProps, labels, ThemeSummary() (+40 more)
 
 ### Community 1 - "index.ts"
 Cohesion: 0.06
-Nodes (47): Dependency rules, react, @testing-library/react, vitest, focusableSelector, useDialogFocus(), iconComponents, IconName (+39 more)
+Nodes (31): react, @testing-library/react, vitest, focusableSelector, useDialogFocus(), Button(), IconButton(), Badge() (+23 more)
 
 ### Community 2 - "compilerOptions"
 Cohesion: 0.04
@@ -113,8 +121,8 @@ Cohesion: 0.12
 Nodes (16): jobs, quality, name, on, pull_request, push, permissions, contents (+8 more)
 
 ### Community 6 - "devDependencies"
-Cohesion: 0.10
-Nodes (20): devDependencies, dependency-cruiser@18.9.1, jsdom@31.3.0, parse5@8.0.0, react@18.3.1, stylelint@18.2.0, @testing-library/react@16.3.3, @testing-library/user-event@14.6.1 (+12 more)
+Cohesion: 0.11
+Nodes (18): devDependencies, husky@9.1.7, postcss@8.5.6, react@18.3.1, @testing-library/jest-dom@8.0.0, @testing-library/react@16.3.3, @types/node@24.19.5, @types/react@18.3.18 (+10 more)
 
 ### Community 7 - "eslint.config.mjs"
 Cohesion: 0.15
@@ -134,7 +142,7 @@ Nodes (25): Contributing, Implemented and planned, Package architecture, Public 
 
 ### Community 11 - "check-source-comments.mjs"
 Cohesion: 0.06
-Nodes (39): postcss@8.5.6, postcss, collectComments(), collectHtmlComments(), collectShellComments(), getShellQuoteState(), ignoredDirectories, inspectSourceComments() (+31 more)
+Nodes (41): vite@6.4.6, @vitejs/plugin-react@4.3.4, vite, @vitejs/plugin-react, collectComments(), collectHtmlComments(), collectShellComments(), getShellQuoteState() (+33 more)
 
 ### Community 12 - "with"
 Cohesion: 0.08
@@ -200,30 +208,34 @@ Nodes (5): allowBuilds, esbuild, overrides, rollup, packages
 Cohesion: 0.40
 Nodes (5): react-dom@18.3.1, peerDependencies, react@^18.3.1, react-dom@^18.3.1, react-dom
 
+### Community 34 - "button.component.tsx"
+Cohesion: 0.14
+Nodes (17): Dependency rules, iconComponents, IconName, IconRenderAttributes, renderIcon(), buttonSizes, buttonVariants, loadingIndicatorSizes (+9 more)
+
+### Community 38 - "analyze"
+Cohesion: 0.10
+Nodes (20): name, permissions, runs-on, steps, jobs, analyze, name, on (+12 more)
+
 ### Community 42 - "Repository hygiene and Git ignore policy"
 Cohesion: 0.08
 Nodes (22): Agent instruction governance, Enforcement, Inheritance and ownership, Maintenance and review, Environment and credentials, Generated files and package distribution, Graphify and agent knowledge, Ownership (+14 more)
 
-### Community 53 - "@vitejs/plugin-react"
-Cohesion: 0.33
-Nodes (4): vite@6.4.6, @vitejs/plugin-react@4.3.4, vite, @vitejs/plugin-react
-
 ## Knowledge Gaps
-- **35 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **37 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `Theme architecture` connect `index.ts` to `README.md`?**
-  _High betweenness centrality (0.172) - this node is a cross-community bridge._
+  _High betweenness centrality (0.161) - this node is a cross-community bridge._
 - **Should `index.ts` be split into smaller, more focused modules?**
-  _Cohesion score 0.05960755275823769 - nodes in this community are weakly interconnected._
-- **Why does `vitest` connect `index.ts` to `index.ts`, `devDependencies`, `eslint.config.mjs`, `package.json`, `check-source-comments.mjs`, `check-governance.mjs`, `@vitejs/plugin-react`?**
-  _High betweenness centrality (0.139) - this node is a cross-community bridge._
+  _Cohesion score 0.06923361717882266 - nodes in this community are weakly interconnected._
+- **Why does `vitest` connect `index.ts` to `index.ts`, `devDependencies`, `eslint.config.mjs`, `package.json`, `check-source-comments.mjs`, `check-governance.mjs`, `button.component.tsx`?**
+  _High betweenness centrality (0.130) - this node is a cross-community bridge._
 - **Should `index.ts` be split into smaller, more focused modules?**
-  _Cohesion score 0.057729138166894664 - nodes in this community are weakly interconnected._
-- **Why does `react` connect `index.ts` to `index.ts`, `devDependencies`, `package.json`, `react-dom`?**
-  _High betweenness centrality (0.110) - this node is a cross-community bridge._
+  _Cohesion score 0.05727644652250146 - nodes in this community are weakly interconnected._
+- **Why does `react` connect `index.ts` to `index.ts`, `devDependencies`, `package.json`, `react-dom`, `button.component.tsx`?**
+  _High betweenness centrality (0.103) - this node is a cross-community bridge._
 - **Should `compilerOptions` be split into smaller, more focused modules?**
   _Cohesion score 0.0425531914893617 - nodes in this community are weakly interconnected._
 - **Should `scripts` be split into smaller, more focused modules?**

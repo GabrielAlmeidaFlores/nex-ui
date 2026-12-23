@@ -13,6 +13,8 @@
   />
 </picture>
 
+[![Quality](https://github.com/GabrielAlmeidaFlores/nex-ui/actions/workflows/quality.yml/badge.svg?branch=main)](https://github.com/GabrielAlmeidaFlores/nex-ui/actions/workflows/quality.yml)
+
 Nex UI is an independently buildable React component library for reusable
 visual primitives, accessible interaction behavior, semantic design tokens,
 and light/dark/system themes. It does not depend on NexSignVault.
@@ -68,10 +70,11 @@ function App() {
 }
 ```
 
-The package identity is `@gabrielalmeidaflores/nex-ui` version `0.1.0`, hosted
-on GitHub Packages. GitHub Packages requires authentication for npm installs,
-including public packages. Configure the scope and a user-level token with only
-the `read:packages` permission:
+The package identity is `@gabrielalmeidaflores/nex-ui` version `0.1.0`,
+configured for GitHub Packages. After its first GitHub Release, install
+versions from the registry. GitHub Packages requires authentication for npm
+installs, including public packages. Configure the scope and a user-level
+classic token with only the `read:packages` permission:
 
 ```ini
 @gabrielalmeidaflores:registry=https://npm.pkg.github.com
