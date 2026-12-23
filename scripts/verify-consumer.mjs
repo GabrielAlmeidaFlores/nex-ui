@@ -37,7 +37,12 @@ async function verifyConsumer() {
     await writeConsumerFiles(consumerDirectory, archivePath);
     runCommand(
       packageManager,
-      ["install", "--offline", "--ignore-scripts", "--reporter=append-only"],
+      [
+        "install",
+        "--prefer-offline",
+        "--ignore-scripts",
+        "--reporter=append-only",
+      ],
       consumerDirectory,
     );
     runCommand(packageManager, ["exec", "tsc", "--noEmit"], consumerDirectory);
