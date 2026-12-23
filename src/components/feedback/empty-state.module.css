@@ -1,0 +1,24 @@
+.emptyState {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: var(--nex-space-3);
+  padding: var(--nex-space-8);
+  color: var(--nex-color-text-secondary);
+  text-align: center;
+}
+
+.emptyState h3 {
+  margin: 0;
+  color: var(--nex-color-text-primary);
+  font-size: var(--nex-font-size-md);
+  font-weight: var(--nex-font-weight-semibold);
+}
+
+.emptyState p {
+  max-width: 34rem;
+  margin: 0;
+  color: var(--nex-color-text-muted);
+  font-size: var(--nex-font-size-sm);
+  line-height: var(--nex-line-height-normal);
+}

@@ -1,0 +1,12 @@
+{
+  "maxLines": 200,
+  "specialized": {
+    "docs": "Canonical architecture, engineering, design and distribution documentation have distinct accuracy requirements.",
+    "scripts": "Repository-wide validators and package verification require actionable diagnostics and focused tests.",
+    "skills": "Task workflows have dedicated activation, catalog and validation requirements.",
+    "src": "Package implementation owns dependency direction, theme contracts, accessibility and public exports.",
+    "src/components": "The shared component API has specific accessibility, interaction, token and testing invariants.",
+    "tests": "Tests own observable contracts, browser accessibility and visual baseline review."
+  },
+  "moduleRoots": []
+}

@@ -1,0 +1,129 @@
+.showcase {
+  width: min(100% - 3rem, 76rem);
+  margin-inline: auto;
+  padding-block: 3rem;
+}
+
+.showcaseHeader {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--nex-space-6);
+  margin-bottom: var(--nex-space-8);
+}
+
+.showcaseBrand {
+  display: block;
+  width: 106px;
+  height: auto;
+  margin-bottom: var(--nex-space-2);
+}
+
+.showcaseHeader h1 {
+  margin: 0;
+  font-size: clamp(2rem, 5vw, 3rem);
+  font-weight: var(--nex-font-weight-semibold);
+  letter-spacing: var(--nex-letter-spacing-tight);
+}
+
+.showcaseDescription {
+  margin: var(--nex-space-2) 0 0;
+  color: var(--nex-color-text-secondary);
+}
+
+.showcaseHeader label {
+  margin-top: var(--nex-space-2);
+}
+
+.showcaseGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--nex-space-4);
+}
+
+.showcaseCard {
+  min-width: 0;
+  padding: var(--nex-space-5);
+  border: var(--nex-border-width) solid var(--nex-color-border);
+  border-radius: var(--nex-radius-lg);
+  background-color: var(--nex-color-surface);
+}
+
+.showcaseCard h2 {
+  margin: 0 0 var(--nex-space-4);
+  color: var(--nex-color-text-secondary);
+  font-size: var(--nex-font-size-sm);
+  font-weight: var(--nex-font-weight-medium);
+}
+
+.showcaseExample {
+  display: flex;
+  min-height: 4.5rem;
+  align-items: center;
+  gap: var(--nex-space-3);
+}
+
+.showcaseRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--nex-space-2);
+}
+
+.showcaseField {
+  display: grid;
+  width: min(100%, 22rem);
+  gap: var(--nex-space-2);
+  color: var(--nex-color-text-secondary);
+  font-size: var(--nex-font-size-sm);
+}
+
+.showcaseProgress {
+  display: flex;
+  width: min(100%, 22rem);
+  align-items: center;
+  gap: var(--nex-space-4);
+}
+
+.showcaseProgress > :first-child {
+  flex: 1 1 auto;
+}
+
+.galleryCard {
+  padding: var(--nex-space-4);
+}
+
+.galleryDialog {
+  width: min(100%, 28rem);
+  padding: var(--nex-space-6);
+}
+
+.galleryDialog h3 {
+  margin-top: 0;
+}
+
+.galleryDialog p {
+  color: var(--nex-color-text-secondary);
+}
+
+.brandScope {
+  padding: var(--nex-space-3);
+  border: var(--nex-border-width) solid var(--nex-color-border);
+  border-radius: var(--nex-radius-md);
+}
+
+@media (width <= 48rem) {
+  .showcase {
+    width: min(100% - 2rem, 40rem);
+    padding-block: 2rem;
+  }
+
+  .showcaseHeader {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .showcaseGrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

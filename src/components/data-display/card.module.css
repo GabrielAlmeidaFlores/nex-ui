@@ -1,0 +1,8 @@
+.card {
+  min-width: 0;
+  border: var(--nex-border-width) solid var(--nex-color-border-subtle);
+  border-radius: var(--nex-radius-lg);
+  color: var(--nex-color-text-primary);
+  background-color: var(--nex-color-surface);
+  box-shadow: var(--nex-shadow-sm);
+}

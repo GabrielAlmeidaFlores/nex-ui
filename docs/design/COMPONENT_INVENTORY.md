@@ -1,0 +1,37 @@
+# Component inventory
+
+| Component                  | Responsibility and public behavior                                                                                                            | States / theme / accessibility                                                                | Status          |
+| -------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- | --------------- |
+| `Button`                   | Native action, semantic variants and sizes, loading and disabled states                                                                       | Focus-visible, native type, `aria-busy`, localized pending status, semantic light/dark tokens | VERIFIED        |
+| `IconButton`               | Icon-only action requiring a localized accessible label; supports pending state                                                               | Decorative icon, native button keyboard behavior, theme-aware focus                           | VERIFIED        |
+| `Icon`                     | Stable, vendor-independent icon identifiers and SVG attributes, including `arrow-down-to-line`, `arrow-up-right`, `clock-3`, and `file-check` | Decorative by default; named image when labelled                                              | VERIFIED        |
+| `TextInput`                | Native text input with size, invalid-state, and forwarded-ref contract                                                                        | Label supplied by consumer, invalid ARIA state, focus and disabled                            | VERIFIED        |
+| `Badge`                    | Generic neutral and semantic status labels                                                                                                    | Neutral/success/warning/danger/info token variants                                            | VERIFIED        |
+| `Card`                     | Composable neutral content surface                                                                                                            | Semantic border, surface, and elevation                                                       | VERIFIED        |
+| `EmptyState`               | Generic empty result with caller-owned copy/action                                                                                            | Decorative icon; no false live-region announcement                                            | VERIFIED        |
+| `Spinner`                  | Progress indicator                                                                                                                            | Accessible status when labelled; reduced-motion support                                       | VERIFIED        |
+| `Skeleton`                 | Decorative placeholder for content that is not yet available                                                                                  | Hidden from assistive technology; reduced-motion support                                      | VERIFIED        |
+| `LoadingState`             | Generic pending status with caller-owned localized message                                                                                    | Polite status region, busy state, decorative spinner                                          | VERIFIED        |
+| `ProgressBar`              | Native determinate or indeterminate progress bar                                                                                              | Native progress semantics; caller-provided accessible label                                   | VERIFIED        |
+| `CircularProgress`         | SVG determinate progress indicator                                                                                                            | Progressbar semantics, clamped value, caller-provided label                                   | VERIFIED        |
+| `Popover`                  | Named dialog with focus containment and dismissal                                                                                             | Escape, backdrop, focus restoration, current scope inheritance                                | VERIFIED        |
+| `ThemeProvider`            | Preference state, system resolution, persistence, theme variables                                                                             | Light/dark/system, controlled or uncontrolled                                                 | VERIFIED        |
+| `ThemeScope`               | Nested resolved mode and branding overrides                                                                                                   | Namespaced variables; no cross-scope portal behavior                                          | VERIFIED        |
+| `ThemeSwitcher`            | Localized light/dark/system preference selection                                                                                              | Native keyboard support and visible focus                                                     | VERIFIED        |
+| `Select` / `Combobox`      | Generic robust selection primitives                                                                                                           | Not implemented                                                                               | NOT_IMPLEMENTED |
+| `Calendar` / `DatePicker`  | Locale-aware date selection                                                                                                                   | Not implemented                                                                               | NOT_IMPLEMENTED |
+| `DataTable`                | Generic typed data presentation                                                                                                               | NexSignVault EnvelopeTable remains product-owned                                              | NOT_IMPLEMENTED |
+| `Toast` / `Alert`          | Generic feedback mechanisms                                                                                                                   | Not implemented                                                                               | NOT_IMPLEMENTED |
+| `Tabs` / layout primitives | Generic navigation and layout composition                                                                                                     | Not implemented                                                                               | NOT_IMPLEMENTED |
+
+The `VERIFIED` entries have public examples, focused behavior tests, and were
+included in the successful package quality and isolated-consumer checks. The
+`NOT_IMPLEMENTED` entries are capability gaps, not promises that an API already
+exists.
+
+This inventory predates the expanded enterprise catalog requirement. It is not
+yet a complete capability-by-capability inventory: the broader actions, form,
+selection, date/time, file/media, overlay, data-display, navigation, feedback,
+application-pattern, and hook catalogs still require implementation and review.
+The current audit records every requested capability and its observed public
+status in [the consolidation capability inventory](../audits/2026-12-23-consolidation-readiness/COMPONENT_INVENTORY.md).

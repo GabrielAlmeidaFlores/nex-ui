@@ -1,0 +1,33 @@
+.skeleton {
+  display: block;
+  min-width: 0;
+  border-radius: var(--nex-radius-sm);
+  background-color: var(--nex-color-surface-muted);
+  animation: skeleton-pulse var(--nex-motion-loading) var(--nex-motion-ease)
+    infinite;
+}
+
+.text {
+  height: 0.75em;
+}
+
+.rectangular {
+  height: 1rem;
+}
+
+.circular {
+  aspect-ratio: 1;
+  border-radius: var(--nex-radius-full);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .skeleton {
+    animation: none;
+  }
+}
+
+@keyframes skeleton-pulse {
+  50% {
+    opacity: 0.55;
+  }
+}

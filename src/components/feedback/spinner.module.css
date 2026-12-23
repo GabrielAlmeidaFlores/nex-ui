@@ -1,0 +1,20 @@
+.spinner {
+  display: inline-block;
+  flex: 0 0 auto;
+  border: 2px solid var(--nex-color-border-strong);
+  border-right-color: transparent;
+  border-radius: var(--nex-radius-full);
+  animation: spin var(--nex-motion-loading) linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .spinner {
+    animation: none;
+  }
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

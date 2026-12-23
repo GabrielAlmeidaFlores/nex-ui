@@ -1,0 +1,55 @@
+:root,
+[data-nex-theme] {
+  --nex-font-family-sans:
+    inter, ui-sans-serif, system-ui, -apple-system, blinkmacsystemfont,
+    "Segoe UI", sans-serif;
+  --nex-font-family-mono: ui-monospace, sfmono-regular, menlo, monospace;
+  --nex-font-size-xs: 0.75rem;
+  --nex-font-size-sm: 0.875rem;
+  --nex-font-size-md: 1rem;
+  --nex-font-size-lg: 1.125rem;
+  --nex-font-size-xl: 1.25rem;
+  --nex-font-size-2xl: 1.5rem;
+  --nex-font-weight-normal: 400;
+  --nex-font-weight-medium: 500;
+  --nex-font-weight-semibold: 600;
+  --nex-font-weight-bold: 700;
+  --nex-line-height-tight: 1.25;
+  --nex-line-height-normal: 1.5;
+  --nex-line-height-relaxed: 1.65;
+  --nex-letter-spacing-tight: -0.025em;
+  --nex-letter-spacing-normal: 0;
+  --nex-space-1: 0.25rem;
+  --nex-space-2: 0.5rem;
+  --nex-space-3: 0.75rem;
+  --nex-space-4: 1rem;
+  --nex-space-5: 1.25rem;
+  --nex-space-6: 1.5rem;
+  --nex-space-8: 2rem;
+  --nex-space-10: 2.5rem;
+  --nex-space-12: 3rem;
+  --nex-radius-sm: 0.375rem;
+  --nex-radius-md: 0.5rem;
+  --nex-radius-lg: 0.75rem;
+  --nex-radius-xl: 1rem;
+  --nex-radius-full: 9999px;
+  --nex-border-width: 1px;
+  --nex-focus-width: 2px;
+  --nex-focus-offset: 2px;
+  --nex-motion-fast: 120ms;
+  --nex-motion-normal: 180ms;
+  --nex-motion-loading: 1400ms;
+  --nex-motion-ease: cubic-bezier(0.2, 0, 0, 1);
+  --nex-shadow-sm: 0 1px 2px var(--nex-color-shadow);
+  --nex-shadow-md: 0 8px 24px var(--nex-color-shadow);
+  --nex-z-popover: 40;
+  --nex-z-dialog: 50;
+  --nex-control-height-sm: 2rem;
+  --nex-control-height-md: 2.375rem;
+  --nex-control-height-lg: 2.75rem;
+  --nex-density-scale: 1;
+}
+
+[data-nex-density="compact"] {
+  --nex-density-scale: 0.875;
+}

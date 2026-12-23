@@ -1,0 +1,22 @@
+@import url("./tokens/primitives.css");
+@import url("./tokens/semantic.css");
+
+:root,
+[data-nex-theme] {
+  font-family: var(--nex-font-family-sans);
+  color: var(--nex-color-text-primary);
+  background-color: var(--nex-color-background);
+  font-synthesis: none;
+  text-rendering: optimizelegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+::selection {
+  color: var(--nex-color-text-primary);
+  background-color: var(--nex-color-selection);
+}

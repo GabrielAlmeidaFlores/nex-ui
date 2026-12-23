@@ -1,0 +1,22 @@
+.progress {
+  display: block;
+  flex: 0 0 auto;
+  color: var(--nex-color-text-primary);
+}
+
+.track,
+.value {
+  fill: none;
+  stroke-width: 2.5;
+}
+
+.track {
+  stroke: var(--nex-color-border);
+}
+
+.value {
+  transform: rotate(-90deg);
+  transform-origin: center;
+  stroke: currentcolor;
+  stroke-linecap: round;
+}

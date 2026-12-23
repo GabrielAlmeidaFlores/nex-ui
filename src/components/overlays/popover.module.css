@@ -1,0 +1,37 @@
+.backdrop {
+  position: fixed;
+  z-index: var(--nex-z-popover);
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: var(--nex-space-4);
+  background-color: var(--nex-color-overlay);
+}
+
+.dialog {
+  position: relative;
+  max-width: 100%;
+  max-height: min(90vh, 60rem);
+  overflow: auto;
+  border: var(--nex-border-width) solid var(--nex-color-border);
+  border-radius: var(--nex-radius-lg);
+  color: var(--nex-color-text-primary);
+  background-color: var(--nex-color-surface-overlay);
+  box-shadow: var(--nex-shadow-md);
+}
+
+.dialog:focus {
+  outline: none;
+}
+
+@media (width <= 40rem) {
+  .backdrop {
+    align-items: end;
+    padding: var(--nex-space-2);
+  }
+
+  .dialog {
+    width: 100%;
+    max-height: calc(100dvh - var(--nex-space-4));
+  }
+}

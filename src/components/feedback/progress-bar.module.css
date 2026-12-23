@@ -1,0 +1,55 @@
+.progress {
+  display: block;
+  width: 100%;
+  height: var(--nex-space-2);
+  overflow: hidden;
+  appearance: none;
+  border: 0;
+  border-radius: var(--nex-radius-full);
+  background-color: var(--nex-color-surface-muted);
+  color: var(--nex-color-text-primary);
+}
+
+.progress::-webkit-progress-bar {
+  border-radius: var(--nex-radius-full);
+  background-color: var(--nex-color-surface-muted);
+}
+
+.progress::-webkit-progress-value {
+  border-radius: var(--nex-radius-full);
+  background-color: currentcolor;
+  transition: width var(--nex-motion-normal) var(--nex-motion-ease);
+}
+
+.progress::-moz-progress-bar {
+  border-radius: var(--nex-radius-full);
+  background-color: currentcolor;
+  transition: width var(--nex-motion-normal) var(--nex-motion-ease);
+}
+
+.progress:not([value])::-webkit-progress-value {
+  width: 35%;
+  animation: progress-indeterminate var(--nex-motion-loading)
+    var(--nex-motion-ease) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .progress::-webkit-progress-value,
+  .progress::-moz-progress-bar {
+    transition-duration: 0ms;
+  }
+
+  .progress:not([value])::-webkit-progress-value {
+    animation: none;
+  }
+}
+
+@keyframes progress-indeterminate {
+  from {
+    transform: translateX(-100%);
+  }
+
+  to {
+    transform: translateX(300%);
+  }
+}
