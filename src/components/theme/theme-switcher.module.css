@@ -7,13 +7,29 @@
 }
 
 .select {
+  appearance: none;
   min-height: var(--nex-control-height-sm);
-  padding: 0 var(--nex-space-2);
+  padding: 0 var(--nex-space-6) 0 var(--nex-space-2);
   border: var(--nex-border-width) solid var(--nex-color-input-border);
   border-radius: var(--nex-radius-md);
   color: var(--nex-color-text-primary);
   background-color: var(--nex-color-input-background);
+  background-image:
+    linear-gradient(45deg, transparent 50%, currentcolor 50%),
+    linear-gradient(135deg, currentcolor 50%, transparent 50%);
+  background-position:
+    calc(100% - 0.75rem) 50%,
+    calc(100% - 0.5rem) 50%;
+  background-repeat: no-repeat;
+  background-size: 0.25rem 0.25rem;
   font: inherit;
+}
+
+.select:dir(rtl) {
+  padding: 0 var(--nex-space-2) 0 var(--nex-space-6);
+  background-position:
+    0.5rem 50%,
+    0.75rem 50%;
 }
 
 .select:focus-visible {
